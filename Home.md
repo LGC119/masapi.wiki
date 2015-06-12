@@ -1,6 +1,5 @@
 为公司4.0系统开发的SDK。
 
-集成了两位大神的sdk
 *  [overtrue/wechat](https://github.com/overtrue/wechat)可能是目前最优雅的微信公众平台 SDK 了
 
 > 做了一些修改，微信sdk增加了群发功能，将一些接口对接由微信改为4.0平台。
