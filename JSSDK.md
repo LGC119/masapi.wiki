@@ -1,16 +1,16 @@
-本 SDK 同样由 `Overtrue\Wechat\Js` 提供了 JSSDK 相关的功能。
+本 SDK 同样由 `MasApi\Wechat\Js` 提供了 JSSDK 相关的功能。
 
 ### 获取实例
 
 ```php
 <?php
 
-use Overtrue\Wechat\Js;
+use MasApi\Wechat\Js;
 
-$appId  = 'wx3cf0f39249eb0e60';
-$secret = 'f1c242f4f28f735d4687abb469072a29';
+$appId  = 'wxdb814bdb80e938ba';
+$masToken = 'sqY1FFBc0Z27EYx0GshJ2058tPxR7pDEjBHlkhLR';
 
-$js = new Js($appId, $secret);
+$js = new Js($appId, $masToken);
 ```
 ### API
 
@@ -34,7 +34,7 @@ example:
 <script type="text/javascript" charset="utf-8">
 wx.config({
     debug: true,
-    appId: 'wx3cf0f39249eb0e60',
+    appId: 'wxdb814bdb80e938ba',
     timestamp: 1430009304,
     nonceStr: 'qey94m021ik',
     signature: '4F76593A4245644FAE4E1BC940F6422A0C3EC03E',

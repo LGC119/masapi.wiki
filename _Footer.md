@@ -1,3 +1,5 @@
-[Laravel 5 版: overtrue/laravel-wechat](https://github.com/overtrue/laravel-wechat)
+有关微信API详见：[微信官方文档](http://mp.weixin.qq.com/wiki/home/index.html)
 
-可能由于微信的接口调整导致某些接口不能正常使用，请及时给我反馈，谢谢！https://github.com/overtrue/wechat/issues
+关于命名空间的使用：[PHP官方文档](http://php.net/manual/zh/language.namespaces.php)
+
+接口中遇到的问题请反馈给我：https://github.com/LGC119/masapi/issues/
