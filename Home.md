@@ -1,4 +1,4 @@
-为公司4.0系统开发的SDK。
+为公司4.0系统开发的SDK(记得切换到lgc分支～)。
 
 *  [overtrue/wechat](https://github.com/overtrue/wechat)可能是目前最优雅的微信公众平台 SDK 了
 
